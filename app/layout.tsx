@@ -84,6 +84,10 @@ export default async function RootLayout({
         <SiteHeader />
         <main id="main">{children}</main>
         <SiteFooter />
+        <script
+          async
+          src={`https://admin.globle-trade.com/api/public/analytics.js?tenantId=${encodeURIComponent(process.env.NEXT_PUBLIC_TENANT_ID || "102601ac-906a-4fc3-9050-0005d104d38c")}`}
+        />
       </body>
     </html>
   )
